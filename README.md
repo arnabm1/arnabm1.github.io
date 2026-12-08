@@ -14,7 +14,7 @@ I am a research fellow at Pfizer with a research focus on predictive modeling fo
 ## Work Experience
 **AI/ML Research Fellow@ Pfizer (_September 2026 - Present_)**
 - Working as an AI/ML research fellow for the seasonal strain change and vaccine applications team at Pearl river, NY. Research encapsulates wide range of topics including temporal forecasting, genomic sequence modeling, time-series foundations models, etc.  
-- 
+  
 **Postdoctoral Research Associate@ Los Alamos National Laboratory (_November 2024 - August 2026_)**
 - Working as a postdoctoral research associate with the Environmental and Natural Resources Security research group (EES-16) with a concentration on developing multimodal foundation models for environmental and subsurface applications. Current focuses include but not limited to 1) Foundation models for earth subsurface, 2) Multimodal data fusion for environmental applications, 3) Remote sensing for methane plume analysis, and 4) Meta learning for chemical property prediction.
   
