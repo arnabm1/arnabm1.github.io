@@ -1,7 +1,7 @@
 # Postdoc, AI/ML Researcher
 ### [Resume](https://drive.google.com/file/d/1fxH7u9HFycTa7Wb6eyBDLqdbVc8hk2ld/view?usp=sharing), [CV](https://drive.google.com/file/d/14eZZxgJSmT3DLtMzCmIF7zF7x-85Kui9/view?usp=sharing), [Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=VX1E48AAAAAJ&sortby=pubdate)
 ## About
-I am a postdoc at Los Alamos National Laboratory with a PhD in Computer Engineering from the University of Maryland Baltimore County and with both academic and internship experience in developing explainable deep learning modules for audios and images as well as their deployment on embedded devices. Specialties include but are not limited to Python, MATLAB, C Programming, TensorFlow, PyTorch, and Verilog. Previously, I worked as an intern at Infineon Technologies with a focus on building transparent and interpretable AI models. Current research interests focus on foundation models for earth subsurface, hardware-aware fine-tuning of DNNs, explainable AI, compression techniques for Embedded AI, and AI/ML for vision, audio, time-series, and healthcare applications.
+I am a research fellow at Pfizer with a research focus on predictive modeling for seasonal viral vaccines. Prior to Pfizer, I worked as postdoc at Los Alamos National Laboratory and received my PhD in Computer Engineering from the University of Maryland Baltimore County. Experiences include both academic and internship tenures in developing explainable deep learning modules for temporal, audios and vision data as well as their deployment on embedded devices. Specialties include but are not limited to Python, MATLAB, C Programming, TensorFlow, PyTorch, and Verilog. I also prior experience of working as an intern at Infineon Technologies with a focus on building transparent and interpretable AI models. Current research interests focus on times series forecasting, sequence modeling, foundation models for earth subsurface, hardware-aware fine-tuning of DNNs, explainable AI, compression techniques for Embedded AI, and in general AI/ML for vision, audio, time-series, and healthcare applications.
 
 ## Education
 - PhD, Computer Engineering 
@@ -12,7 +12,10 @@ I am a postdoc at Los Alamos National Laboratory with a PhD in Computer Engineer
     - Chittagong University of Engineering and Technology (CUET), Bangladesh (October 2017)
  
 ## Work Experience
-**Postdoctoral Research Associate@ Los Alamos National Laboratory (_November 2024 - Present_)**
+**AI/ML Research Fellow@ Pfizer (_September 2026 - Present_)**
+- Working as an AI/ML research fellow for the seasonal strain change and vaccine applications team at Pearl river, NY. Research encapsulates wide range of topics including temporal forecasting, genomic sequence modeling, time-series foundations models, etc.  
+- 
+**Postdoctoral Research Associate@ Los Alamos National Laboratory (_November 2024 - August 2026_)**
 - Working as a postdoctoral research associate with the Environmental and Natural Resources Security research group (EES-16) with a concentration on developing multimodal foundation models for environmental and subsurface applications. Current focuses include but not limited to 1) Foundation models for earth subsurface, 2) Multimodal data fusion for environmental applications, 3) Remote sensing for methane plume analysis, and 4) Meta learning for chemical property prediction.
   
 **Visiting Research Scholar @ Johns Hopkins University (_September 2023 - October 2024_)**
